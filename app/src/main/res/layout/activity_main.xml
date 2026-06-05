@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- INPUT -->
+        <EditText
+            android:id="@+id/edtTask"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter task"/>
+
+        <!-- ADD TASK -->
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADD TASK"/>
+
+        <!-- RECYCLER VIEW -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerTasks"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"/>
+
+        <!-- FRAGMENT BUTTONS -->
+        <Button
+            android:id="@+id/btnAddFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add First Fragment"/>
+
+        <Button
+            android:id="@+id/btnReplace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Replace Fragment"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"/>
+
+        <Button
+            android:id="@+id/btnFade"
+            android:text="Fade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnScale"
+            android:text="Scale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnRotate"
+            android:text="Rotate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnTranslate"
+            android:text="Translate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- DISPLAY COMPONENT BUTTONS -->
+        <Button
+            android:id="@+id/btnToast"
+            android:text="Show Toast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnSnackbar"
+            android:text="Show Snackbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnDialog"
+            android:text="Show AlertDialog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnDatePicker"
+            android:text="Show DatePicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnTimePicker"
+            android:text="Show TimePicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnDialogFragment"
+            android:text="Show DialogFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- FRAGMENT CONTAINER -->
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#EEEEEE"/>
+
+    </LinearLayout>
+</ScrollView>
